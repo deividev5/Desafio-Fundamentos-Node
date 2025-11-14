@@ -16,7 +16,7 @@ Foi criado como parte de um desafio de fundamentos de Node.js, com foco em manip
 - [Rotas da API](#rotas-da-api)  
 - [Importação de Dados via CSV](#importacao-de-dados-via-csv)  
 - [Requisitos](#requisitos)  
-- [Observações](#observacoes)  
+- [Observações](#Observacoes)  
 - [Licença](#licenca)  
 
 ---
